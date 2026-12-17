@@ -3,8 +3,8 @@
 Mod Forge 1.8.9 (client-side) par **TristanPbty** qui applique un look plus moderne sur Minecraft 1.8.9 **sans ajouter de nouveaux blocs/items**.
 
 <p align="left">
-  <a href="https://github.com/TristanPbty/mc189-textures/releases"><img src="https://img.shields.io/badge/Download-JAR-2ea44f?style=for-the-badge" alt="Download JAR"></a>
-  <a href="https://github.com/TristanPbty/mc189-textures"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github" alt="GitHub Repo"></a>
+  <a href="https://github.com/TristanPbty/Old-But-New/releases"><img src="https://img.shields.io/badge/Download-JAR-2ea44f?style=for-the-badge" alt="Download JAR"></a>
+  <a href="https://github.com/TristanPbty/Old-But-New"><img src="https://img.shields.io/badge/GitHub-Repo-181717?style=for-the-badge&logo=github" alt="GitHub Repo"></a>
   <a href="https://files.minecraftforge.net/net/minecraftforge/forge/index_1.8.9.html"><img src="https://img.shields.io/badge/Forge-1.8.9-orange?style=for-the-badge" alt="Forge 1.8.9"></a>
   <a href="https://www.minecraft.net/"><img src="https://img.shields.io/badge/Minecraft-1.8.9-62B47A?style=for-the-badge" alt="Minecraft 1.8.9"></a>
 </p>
