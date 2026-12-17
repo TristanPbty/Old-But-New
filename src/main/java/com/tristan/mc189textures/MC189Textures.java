@@ -13,8 +13,8 @@ import net.minecraftforge.fml.common.event.FMLPreInitializationEvent;
 @Mod(modid = MC189Textures.MODID, name = MC189Textures.NAME, version = MC189Textures.VERSION, clientSideOnly = true, acceptedMinecraftVersions = "[1.8.9]")
 public class MC189Textures {
     public static final String MODID = "mc189textures";
-    public static final String NAME = "MC 1.8.9 New Textures";
-    public static final String VERSION = "0.1.0";
+    public static final String NAME = "Old But New";
+    public static final String VERSION = "1.0.0";
 
     @Mod.EventHandler
     public void preInit(FMLPreInitializationEvent event) {

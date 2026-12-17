@@ -1,6 +1,6 @@
-# MC 1.8.9 New Textures
+# Old But New
 
-Mod Forge 1.8.9 (client-side) qui applique un look plus moderne sur Minecraft 1.8.9 **sans ajouter de nouveaux blocs/items**.
+Mod Forge 1.8.9 (client-side) par **TristanPbty** qui applique un look plus moderne sur Minecraft 1.8.9 **sans ajouter de nouveaux blocs/items**.
 
 <p align="left">
   <a href="https://github.com/TristanPbty/mc189-textures/releases"><img src="https://img.shields.io/badge/Download-JAR-2ea44f?style=for-the-badge" alt="Download JAR"></a>

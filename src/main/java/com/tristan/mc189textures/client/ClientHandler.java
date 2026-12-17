@@ -14,7 +14,7 @@ import org.lwjgl.input.Keyboard;
 
 public class ClientHandler {
     private final Minecraft mc = Minecraft.getMinecraft();
-    private final KeyBinding sprintToggleKey = new KeyBinding("Sprint Toggle (QoL)", Keyboard.KEY_G, "MC 1.8.9 New Textures");
+    private final KeyBinding sprintToggleKey = new KeyBinding("Sprint Toggle (QoL)", Keyboard.KEY_G, "Old But New");
     private boolean sprintToggled = false;
     private float smoothFovMultiplier = 1.0F;
     private float smoothEyeHeight = 1.62F;

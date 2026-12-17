@@ -11,7 +11,7 @@ buildscript {
 
 apply plugin: 'net.minecraftforge.gradle.forge'
 
-version = "0.1.0"
+version = "1.0.0"
 group = "com.tristan.mc189textures"
 archivesBaseName = "mc189textures"
 
