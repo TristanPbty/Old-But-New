@@ -7,10 +7,13 @@ Donne un look plus moderne à Minecraft 1.8.9, sans ajouter de nouveaux blocs/it
 
 <br>
 
-<a href="https://github.com/TristanPbty/Old-But-New/releases/latest"><img src="https://img.shields.io/badge/⬇_TÉLÉCHARGER-2ea44f?style=flat&logoColor=white&labelColor=1a1a1a" alt="Télécharger"></a>
-<a href="https://github.com/TristanPbty/Old-But-New"><img src="https://img.shields.io/badge/REPO-181717?style=flat&logo=github&logoColor=white&labelColor=1a1a1a" alt="GitHub"></a>
-<a href="https://files.minecraftforge.net/net/minecraftforge/forge/index_1.8.9.html"><img src="https://img.shields.io/badge/FORGE_1.8.9-F5820D?style=flat&logoColor=white&labelColor=1a1a1a" alt="Forge"></a>
-<a href="https://www.minecraft.net/"><img src="https://img.shields.io/badge/MINECRAFT_1.8.9-62B47A?style=flat&logoColor=white&labelColor=1a1a1a" alt="Minecraft"></a>
+<a href="https://github.com/TristanPbty/Old-But-New/releases/latest"><img src="https://img.shields.io/badge/⬇_TÉLÉCHARGER-LE_MOD-2ea44f?style=for-the-badge&labelColor=1f6f3a" alt="Télécharger"></a>
+&nbsp;
+<a href="https://github.com/TristanPbty/Old-But-New"><img src="https://img.shields.io/badge/GITHUB-REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+&nbsp;
+<a href="https://files.minecraftforge.net/net/minecraftforge/forge/index_1.8.9.html"><img src="https://img.shields.io/badge/FORGE-1.8.9-F5820D?style=for-the-badge&labelColor=8a4300" alt="Forge"></a>
+&nbsp;
+<a href="https://www.minecraft.net/"><img src="https://img.shields.io/badge/MINECRAFT-1.8.9-62B47A?style=for-the-badge&labelColor=2f6b45" alt="Minecraft"></a>
 
 </div>
 
