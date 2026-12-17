@@ -1,0 +1,16 @@
+[
+{
+  "modid": "mc189textures",
+  "name": "MC 1.8.9 New Textures",
+  "description": "Applique le pack de textures Old Version But New Texture comme look par défaut (sans nouveau bloc/item).",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Tristan"],
+  "credits": "Pack: Old Version But New Texture [1.8.X].",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
